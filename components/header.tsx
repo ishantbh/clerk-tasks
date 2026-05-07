@@ -10,7 +10,7 @@ export default function Header() {
       <div className='w-full container mx-auto p-4'>
         <div className='flex items-center justify-between gap-2'>
           <div className='text-xl sm:text-2xl font-semibold'>
-            <Link href='/'>Tasks</Link>
+            <Link href='/dashboard'>Tasks</Link>
           </div>
           <div className='flex items-center gap-4'>
             <OrganizationSwitcher />

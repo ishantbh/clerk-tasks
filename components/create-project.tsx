@@ -5,6 +5,8 @@ import React, { useState } from 'react'
 import { Loader2 } from 'lucide-react'
 import { toast } from 'sonner'
 
+import { createProjectAction } from '@/lib/actions'
+
 import { Button } from '@/components/ui/button'
 import {
   Dialog,
@@ -49,17 +51,23 @@ export default function CreateProject() {
         return
       }
 
-      // TODO: Create project in db
+      // Create project in db
+      const result = await createProjectAction({ projectName })
 
-      console.log({ projectName })
+      if (!result.success) {
+        toast.error(result.error)
+        return
+      }
 
       toast.success('Project created successfully')
 
       setOpen(false)
+      setName('')
+      setError(null)
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Something went wrong')
     } finally {
-      resetForm()
+      setIsSubmitting(false)
     }
   }
 

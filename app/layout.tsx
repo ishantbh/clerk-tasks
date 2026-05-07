@@ -6,6 +6,7 @@ import { ClerkProvider } from '@clerk/nextjs'
 import { cn } from '@/lib/utils'
 
 import { ThemeProvider } from '@/components/theme/theme-provider'
+import { Toaster } from '@/components/ui/sonner'
 
 import './globals.css'
 
@@ -44,6 +45,7 @@ export default function RootLayout({
           disableTransitionOnChange
         >
           <ClerkProvider>{children}</ClerkProvider>
+          <Toaster richColors closeButton />
         </ThemeProvider>
       </body>
     </html>

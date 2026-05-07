@@ -1,7 +1,9 @@
+import CreateProject from '@/components/create-project'
+
 export default function Dashboard() {
   return (
     <div>
-      <h1>Dashboard</h1>
+      <CreateProject />
     </div>
   )
 }

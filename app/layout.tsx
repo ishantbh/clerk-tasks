@@ -46,7 +46,9 @@ export default function RootLayout({
         >
           <ClerkProvider>
             <Header />
-            <main className='w-full container mx-auto p-4'>{children}</main>
+            <main className='w-full container mx-auto p-4 flex flex-col flex-1'>
+              {children}
+            </main>
           </ClerkProvider>
         </ThemeProvider>
       </body>

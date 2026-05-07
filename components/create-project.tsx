@@ -92,7 +92,9 @@ export default function CreateProject() {
   return (
     <Dialog open={open} onOpenChange={setOpen}>
       <DialogTrigger asChild>
-        <Button variant='outline'>Create Project</Button>
+        <Button className='h-full min-h-19 rounded-xl'>
+          Create New Project
+        </Button>
       </DialogTrigger>
       <DialogContent className='sm:max-w-sm'>
         <DialogHeader>

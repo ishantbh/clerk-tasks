@@ -1,6 +1,6 @@
 import Link from 'next/link'
 
-import { UserButton } from '@clerk/nextjs'
+import { OrganizationSwitcher, UserButton } from '@clerk/nextjs'
 
 import { ThemeToggle } from '@/components/theme/theme-toggle'
 
@@ -13,6 +13,7 @@ export default function Header() {
             <Link href='/'>Tasks</Link>
           </div>
           <div className='flex items-center gap-4'>
+            <OrganizationSwitcher />
             <UserButton />
             <ThemeToggle />
           </div>

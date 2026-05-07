@@ -6,6 +6,7 @@ import { ClerkProvider } from '@clerk/nextjs'
 import { cn } from '@/lib/utils'
 
 import { ThemeProvider } from '@/components/theme/theme-provider'
+import Header from '@/components/header'
 
 import './globals.css'
 
@@ -43,7 +44,10 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          <ClerkProvider>{children}</ClerkProvider>
+          <ClerkProvider>
+            <Header />
+            <main className='w-full container mx-auto p-4'>{children}</main>
+          </ClerkProvider>
         </ThemeProvider>
       </body>
     </html>
